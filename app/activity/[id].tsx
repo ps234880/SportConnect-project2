@@ -37,7 +37,7 @@ export default function ActivityDetail() {
     }
 
     return (
-        <View style={{ padding: 10 }}>
+        <View style={{ padding: 10, marginTop: 30 }}>
             <Pressable
                 onPress={() => router.push("/tabs/activity")}
                 style={{ marginBottom: 10 }}

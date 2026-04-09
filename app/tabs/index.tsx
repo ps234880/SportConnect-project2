@@ -3,7 +3,7 @@ import { Image, Text, TouchableOpacity, View } from "react-native";
 
 export default function Index() {
   return (
-    <View style={{ flex: 1, padding: 16 }}>
+    <View style={{ flex: 1, padding: 16, marginTop: 30 }}>
       <Text style={{ fontSize: 24, marginBottom: 20, fontWeight: "bold" }}>
         Welcome back
       </Text>
@@ -33,7 +33,16 @@ export default function Index() {
         <Text style={{ color: "#fff", fontWeight: "bold" }}>
           Explore Activities
         </Text>
+
       </TouchableOpacity>
+      <Text
+        onPress={() => router.push("/auth/login")}
+        style={{
+          textDecorationLine: "underline", marginTop: 20
+        }}
+      >
+        Back to login
+      </Text>
     </View>
   );
 }
